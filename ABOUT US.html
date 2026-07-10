@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - US360 Corporate Services Inc</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { 
+            --us-navy: #0a2540; 
+            --us-blue: #635bff; 
+            --warehouse-gray: #f6f9fc;
+            --text-dark: #333333; 
+            --text-muted: #627d98; 
+            --border-color: #e6ebf1; 
+        }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            margin: 0; padding: 0; 
+            line-height: 1.6; 
+            color: var(--text-dark); 
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        /* 独立页头 */
+        .legal-header { max-width: 1312px; width: 100%; margin: 0 auto; padding: 25px 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border-color); box-sizing: border-box; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--us-navy); text-decoration: none; }
+        .logo span { color: var(--us-blue); }
+        
+        .nav-menu { display: flex; align-items: center; gap: 30px; }
+        .nav-link { color: var(--text-dark); text-decoration: none; font-weight: 500; font-size: 0.95rem; }
+        .nav-link:hover { color: var(--us-blue); }
+
+        /* 内容版面布局 */
+        .main-content { max-width: 1312px; width: 100%; margin: 60px auto; padding: 0 20px; flex: 1; box-sizing: border-box; }
+        h1 { font-size: 2.75rem; font-weight: 700; color: var(--us-navy); margin: 0 0 10px 0; letter-spacing: -0.02em; }
+        .subtitle-bar { color: var(--text-muted); font-size: 1.15rem; margin-bottom: 50px; border-bottom: 1px solid var(--border-color); padding-bottom: 20px; }
+        
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-bottom: 60px; align-items: start; }
+        .about-text h2 { font-size: 1.75rem; color: var(--us-navy); margin-top: 0; }
+        .about-text p { color: var(--text-muted); font-size: 1.05rem; line-height: 1.75; margin-bottom: 20px; }
+        
+        .about-image-wrapper img { width: 100%; border-radius: 12px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); object-fit: cover; aspect-ratio: 16/10; }
+
+        /* 核心优势矩阵 */
+        .advantages-title { font-size: 1.8rem; font-weight: 700; color: var(--us-navy); margin: 40px 0 25px 0; }
+        .advantages-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .adv-card { background: var(--warehouse-gray); padding: 35px; border-radius: 8px; border: 1px solid var(--border-color); }
+        .adv-card h4 { margin: 0 0 12px 0; font-size: 1.25rem; color: var(--us-navy); font-weight: 700; }
+        .adv-card p { margin: 0; color: var(--text-muted); font-size: 0.98rem; line-height: 1.65; }
+
+        /* 页脚 */
+        .corporate-footer { background-color: #08121e; color: #adbac7; padding: 60px 20px 30px; font-size: 0.9rem; border-top: 5px solid var(--us-blue); margin-top: 80px; }
+        .footer-grid { max-width: 1312px; margin: 0 auto; display: flex; justify-content: space-between; gap: 50px; padding-bottom: 40px; border-bottom: 1px solid #222e3c; }
+        .footer-brand h3 { color: #ffffff; font-size: 1.5rem; margin: 0 0 20px 0; }
+        .footer-brand p { margin: 6px 0; font-size: 0.9rem; color: #adbac7; }
+        .footer-info h4 { color: #ffffff; margin-top: 0; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.95rem; }
+        .footer-info p { line-height: 1.7; max-width: 500px; color: #adbac7; margin: 0; }
+        .copyright-bar { max-width: 1312px; margin: 30px auto 0; text-align: center; font-size: 0.8rem; color: #566a7f; }
+
+        @media (max-width: 1024px) {
+            .about-grid, .advantages-grid { grid-template-columns: 1fr; gap: 40px; }
+        }
+        @media (max-width: 768px) {
+            .legal-header { flex-direction: column; gap: 15px; }
+            .footer-grid { flex-direction: column; gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="legal-header">
+        <a href="index.html" class="logo">US360 <span>Corporate</span></a>
+        <div class="nav-menu">
+            <a href="index.html" class="nav-link">HOME</a>
+            <a href="about.html" class="nav-link" style="color: var(--us-blue); font-weight:600;">ABOUT US</a>
+        </div>
+    </header>
+    
+    <main class="main-content">
+        <h1>About Our Enterprise</h1>
+        <div class="subtitle-bar">Architecting scalable native operational models across North American distribution channels.</div>
+        
+        <div class="about-grid">
+            <div class="about-text">
+                <h2>Corporate Profile</h2>
+                <p>US360 Corporate Services Inc is a premier commercial optimization and specialized third-party logistics (3PL) infrastructure provider incorporated in the State of New Mexico. We bridge the critical operational gap between global manufacturing networks and native U.S. consumer marketplaces.</p>
+                <p>By leveraging established physical fulfillment facilities, advanced automation systems, and deep localized distribution integration, we empower global brands to maintain completely compliant, highly agile operational nodes inside the United States. Our infrastructure is engineered to clear regulatory hurdles and ensure relentless supply-chain velocity.</p>
+            </div>
+            <div class="about-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1000&q=80" alt="US360 Distribution and Supply Chain Infrastructure">
+            </div>
+        </div>
+
+        <div class="advantages-title">Our Strategic Core Advantages</div>
+        <div class="advantages-grid">
+            <div class="adv-card">
+                <h4>✦ Specialized Material Infrastructure</h4>
+                <p>Unlike conventional fulfillment centers that restrict storage parameters, our New Mexico facilities are fully optimized and compliant under strict OSHA guidelines to store, sort, and fulfill complex merchandise matrices—including cosmetics liquids, facial creams, and mineral chemical powders.</p>
+            </div>
+            <div class="adv-card">
+                <h4>✦ Native Omni-Channel Vendor Alignment</h4>
+                <p>We handle deep platform routing specifications to secure localized vendor status. Our system smoothly adapts to the Electronic Data Interchange (EDI) and packaging criteria mandated by world-class platforms, ensuring seamless drop-shipping validation for enterprise retail networks.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- 终极实体信用背书页脚 -->
+    <footer class="corporate-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>US360 Corporate Services Inc</h3>
+                <p><strong>Corporate Operations Center:</strong></p>
+                <p>1342 NM-333</p>
+                <p>Tijeras, New Mexico 87059</p>
+                <p>United States</p>
+            </div>
+            <div class="footer-info">
+                <h4>U.S. Infrastructure &amp; Operational Transparency</h4>
+                <p>US360 Corporate Services Inc handles enterprise localized growth infrastructures for overseas conglomerates. Our deep regional positioning across the state of New Mexico enables secure corporate setups, rigorous logistical handling for complex materials, and flawless platform API data integration.</p>
+            </div>
+        </div>
+        <div class="copyright-bar">
+            <p>&copy; 2026 US360 Corporate Services Inc. All Rights Reserved. National Supply-Chain &amp; Fulfillment Participant.</p>
+        </div>
+    </footer>
+</body>
+</html>
